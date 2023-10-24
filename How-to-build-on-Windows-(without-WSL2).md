@@ -1,6 +1,5 @@
 https://github.com/digital-go-jp/mojxml2geojson/blob/a6eed1db53cfc1d732743cf590ffb01206a98069/build-windows.md
 
----
 Note: If you are looking for the prepared geojson data, you can download from https://front.geospatial.jp/moj-chizu-shp-download/
 (You don't need to install this project)
 
